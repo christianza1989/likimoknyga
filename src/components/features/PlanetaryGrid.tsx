@@ -37,7 +37,7 @@ export function PlanetaryGrid({ data }: { data: PlanetaryPositions }) {
               <div className="flex-1 min-w-0">
                 <div className="text-[8px] sm:text-[10px] text-slate-400 uppercase tracking-wider leading-tight">{item.sub}</div>
                 <div className="text-xs sm:text-sm font-heading font-bold text-white leading-tight truncate">
-                  {data[item.key as keyof PlanetaryPositions]}
+                  {String(data[item.key as keyof PlanetaryPositions] || '-')}
                 </div>
               </div>
             </div>
@@ -57,7 +57,7 @@ export function PlanetaryGrid({ data }: { data: PlanetaryPositions }) {
               <div className="w-full">
                 <div className="text-[8px] sm:text-[10px] text-slate-400 uppercase tracking-wider mb-0.5 leading-tight truncate">{item.label}</div>
                 <div className="text-lg sm:text-xl font-heading font-bold text-white leading-tight">
-                  {data[item.key as keyof PlanetaryPositions]}
+                  {String(data[item.key as keyof PlanetaryPositions] || '-')}
                 </div>
               </div>
             </div>

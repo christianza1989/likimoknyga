@@ -3,7 +3,7 @@
 import { Navbar } from "../components/layout/Navbar";
 import { Footer } from "../components/layout/Footer";
 import ParticlesBackground from "../components/ui/ParticlesBackground";
-import { CalculatorForm } from "../components/features/CalculatorForm";
+import { CalculatorFormWrapper } from "../components/features/CalculatorFormWrapper";
 import { DiscountPopup } from "../components/ui/DiscountPopup";
 import { Testimonials } from "../components/ui/Testimonials";
 import { Gift, Sparkles, BookOpen, Star, Heart, Zap, ShieldCheck } from "lucide-react";
@@ -81,7 +81,7 @@ export default function Home() {
 
         {/* Calculator Form Section - PATAISYMAS: -mt-24 kad gražiau užliptų */}
         <section className="relative -mt-32 z-30 px-4 pb-20">
-          <CalculatorForm />
+          <CalculatorFormWrapper />
         </section>
 
         {/* NEW SECTION: What's Inside? - PATAISYMAS: NAUJAS VAIZDAS */}
