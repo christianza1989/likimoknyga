@@ -341,7 +341,7 @@ export const NumerologyReportPdf = ({ data }: { data: FullReport }) => (
       )}
     
       <Text style={styles.coverDate}>
-        © {new Date().getFullYear()} Likimoknyga.lt | Generuota su AI
+        © {new Date().getFullYear()} Likimoknyga.lt
       </Text>
     </Page>
 
